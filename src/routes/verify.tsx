@@ -46,16 +46,6 @@ function VerificationFlow() {
 
   // Same-route links retain React state by default. A completed navigation to
   // /verify starts a new attempt for this browser session only.
-  useEffect(
-    () =>
-      router.subscribe("onResolved", ({ toLocation }) => {
-        if (toLocation.pathname === "/verify") {
-          clearSessionState(sessionId);
-          setAttempt((value) => value + 1);
-        }
-      }),
-    [router, sessionId],
-  );
 
   return (
     <VerifyPage
