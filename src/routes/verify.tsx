@@ -217,7 +217,7 @@ function VerifyPage({
         <p className="eyebrow">Verify an offer</p>
         <h1 className="mt-3 text-4xl font-bold">What did they send you?</h1>
         <p className="mt-3 text-muted-foreground">
-          Heuristic checks run entirely in your browser. If you request AI recommendations, redacted
+          Heuristic checks run entirely in your browser. For AI recommendations, redacted
           offer text is sent to NVIDIA's API.
         </p>
 
